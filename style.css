@@ -453,16 +453,28 @@ header{
         padding:20px;
     }
 
-    .t-cards{
+     .t-cards{
+        padding:20px;
         height:auto;
     }
 
-    .t-para{
-        width:100%;
+    .client{
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
     }
 
-    .client{
-        justify-content:center;
+    .cli-img img{
+        width:50px;
+        height:50px;
+    }
+
+    .cli-info img{
+        width:80px;
+    }
+
+    .cli-name{
+        font-size:16px;
     }
 
     .contact-sec{
@@ -526,5 +538,11 @@ header{
         width:100%;
         padding:18px;
     }
+
+    .cli-name{
+    font-weight:700;
+    font-size: 12px;
+
+}
 
 }
